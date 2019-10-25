@@ -1,5 +1,11 @@
 ### [100-Days-Of-Code](DonikaBajrami)
 ### Round 2
+# Goals for this round:
+* Finish JavaScript Grammar Book
+* Finish #JavaScript30 Projects.
+* Finish FreeCodeCamp challanges (JavaScript part). 
+
+
 25/10/19
 ## Day 54.
 ### Today I learned about Git.
@@ -14,4 +20,5 @@ What I learned here:
 * blla blla
 * blla blla
 * blla blla
+
 
